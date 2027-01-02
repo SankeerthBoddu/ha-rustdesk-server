@@ -2,6 +2,19 @@
 
 All notable changes to this Home Assistant App are documented here.
 
+## 1.1.16-5
+
+### 1.1.16-5 Build and Security
+
+- Updated the Home Assistant base image from `21.0.10` to `22.1.0`
+  (Alpine Linux 3.24 → 3.25.1), fixing the high-severity
+  OS-package findings Trivy reported on the previous base image,
+  including OpenSSL and busybox updates.
+
+### 1.1.16-5 Notes
+
+- No RustDesk Server change — still bundles RustDesk Server `1.1.16`.
+
 ## 1.1.16-4
 
 ### 1.1.16-4 Bug Fixes
